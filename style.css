@@ -3,3 +3,4 @@
 .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stats-grid .card{display:grid;gap:4px}.stats-grid small{color:#b6cfdf;font-size:11px}.stats-grid b{font-size:clamp(16px,4vw,22px);overflow-wrap:anywhere}.stats-list{display:grid;gap:6px}.stats-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.stats-row span{text-align:right}.stats-row b{min-width:0}nav button{min-width:0}nav small{font-size:clamp(8px,2.45vw,10px)}
 .row .install{padding:9px 5px;line-height:1.2;text-wrap:balance;min-height:40px}
 .district{display:table;background:#102b40df;color:#eaf6ff;border:1px solid #b4dbf338;border-radius:999px;padding:4px 9px;margin:6px auto 0;font-size:11px;font-weight:700}.district:empty,.city-route:empty{display:none}.city-route{padding-left:3px;color:#d8edff}
+#app{height:100vh;height:100dvh}#world{display:block}

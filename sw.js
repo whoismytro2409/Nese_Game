@@ -1,5 +1,5 @@
-const CACHE='nese-07-v1';
-const ASSETS=['./','index.html','style.css?v=0.7','game.js?v=0.7','city-maps.js?v=0.7','character-art.js?v=0.7','voice-cues.js?v=0.7','voice-uk-07.mp3','manifest.json','icon-192.png','icon-512.png',...Array.from({length:5},(_,i)=>'hero'+i+'.webp'),'city0.webp','city1.webp'];
+const CACHE='nese-07-v2';
+const ASSETS=['./','index.html','style.css?v=0.7.1','game.js?v=0.7.1','city-maps.js?v=0.7','character-art.js?v=0.7','voice-cues.js?v=0.7','voice-uk-07.mp3','manifest.json','icon-192.png','icon-512.png',...Array.from({length:5},(_,i)=>'hero'+i+'.webp'),'city0.webp','city1.webp'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);
  await c.addAll(ASSETS.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
