@@ -1,5 +1,5 @@
-const CACHE='nese-07-v2';
-const ASSETS=['./','index.html','style.css?v=0.7.1','game.js?v=0.7.1','city-maps.js?v=0.7','character-art.js?v=0.7','voice-cues.js?v=0.7','voice-uk-07.mp3','manifest.json','icon-192.png','icon-512.png',...Array.from({length:5},(_,i)=>'hero'+i+'.webp'),'city0.webp','city1.webp'];
+const CACHE='nese-08-v1';
+const ASSETS=['./','index.html','style.css?v=0.8','game.js?v=0.8','city-maps.js?v=0.8','character-art.js?v=0.8','voice-cues.js?v=0.8','voice-uk-08.mp3','obstacle-art.js?v=0.8','manifest.json','icon-192.png','icon-512.png',...Array.from({length:5},(_,i)=>'hero'+i+'.webp'),'city0.webp','city1.webp'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);
  await c.addAll(ASSETS.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
@@ -11,7 +11,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 })()));
 self.addEventListener('fetch',e=>{
  const req=e.request;
- if(req.method!=='GET'||new URL(req.url).origin!==location.origin)return;
+ if(req.method!=='GET'||new URL(req.url).origin!==location.origin||!req.url.startsWith(self.registration.scope))return;
  e.respondWith((async()=>{
   const c=await caches.open(CACHE);
   if(req.mode==='navigate'){

@@ -4,3 +4,33 @@
 .row .install{padding:9px 5px;line-height:1.2;text-wrap:balance;min-height:40px}
 .district{display:table;background:#102b40df;color:#eaf6ff;border:1px solid #b4dbf338;border-radius:999px;padding:4px 9px;margin:6px auto 0;font-size:11px;font-weight:700}.district:empty,.city-route:empty{display:none}.city-route{padding-left:3px;color:#d8edff}
 #app{height:100vh;height:100dvh}#world{display:block}
+
+
+/* 0.8 — snow-glass UI, fewer opaque panels in the playfield. */
+:root{--night:#0b2236;--frost:#ccebf9;--gold:#ffda91;--stroke:#b7e3fc2c}
+header{padding:calc(7px + env(safe-area-inset-top)) 11px 8px;background:linear-gradient(145deg,#0b2236f7,#173a53ef);border-bottom:1px solid var(--stroke);box-shadow:0 4px 18px #05192f24}
+header strong{font-size:clamp(19px,5vw,26px);letter-spacing:-.9px;color:#e6f6ff;text-shadow:0 2px 12px #61b8fb56}
+header small{font-size:10px;background:#96c8e320;border:1px solid #a6e0ff30;border-radius:6px;padding:2px 4px;vertical-align:middle;margin-left:3px}
+header button{border-radius:12px;min-width:40px;min-height:40px;color:#d4ecff;background:#244b6499}
+#hud{inset:calc(57px + env(safe-area-inset-top)) 9px calc(13px + env(safe-area-inset-bottom))}
+.hudrow{gap:6px}.hudrow>div,.balance{background:linear-gradient(145deg,#0b263ad9,#174863b8);backdrop-filter:blur(7px);border:1px solid #bae5ff27;box-shadow:0 2px 9px #06182d20}
+.hudrow>div{padding:6px 9px;border-radius:12px}.hudrow b{font-size:clamp(15px,4.25vw,22px)}.hudrow small{font-weight:650;font-size:9px;letter-spacing:.7px}
+.hudrow button{min-width:41px;padding:7px;border-radius:12px;background:#163d57da}
+.balance{padding:6px 9px;margin-top:5px;font-weight:650;border-radius:11px}.meter{height:5px}
+.district{background:#0b243be5;border:1px solid #c0e7ef41;font-size:11px;letter-spacing:.3px;box-shadow:0 2px 7px #06152c38;border-radius:999px}
+#notice{font-size:clamp(17px,5.6vw,27px);margin-top:24vh;text-shadow:0 2px 4px #071c32,0 0 12px #0a203b}
+.bottomhud button{min-height:48px;border-radius:15px;box-shadow:0 3px 14px #0c1b2e4d}.bottomhud span{background:#0b263be0;border:1px solid #b7e3fc26;border-radius:10px;padding:9px}
+.screen{inset:calc(58px + env(safe-area-inset-top)) 0 calc(68px + env(safe-area-inset-bottom));padding:14px;background:linear-gradient(180deg,#102b403b,#0e263cee 26%,#0a2235 75%)}
+.screen.home{gap:9px;background:linear-gradient(180deg,#0b25410a 0%,#0b254118 22%,#0a2235c4 61%,#0a2235f9 86%)}
+.screen h1{font-size:clamp(30px,9.2vw,44px);letter-spacing:-1.5px;color:#f4faff;text-shadow:0 2px 18px #8cccf045}
+.screen h2{font-size:25px;letter-spacing:-.6px}
+button,select{background:linear-gradient(145deg,#2a526c,#203e57);border-color:var(--stroke)}
+button.primary{background:linear-gradient(145deg,#ffdd96,#f5ad5c 63%,#e29147);box-shadow:0 3px #ae6731,0 0 24px #f4bb4b28;border-radius:15px;letter-spacing:.5px}
+.card,.heroGrid button{background:linear-gradient(145deg,#21465ddc,#17374fe8);border:1px solid #a8def632;border-radius:15px}
+.heroGrid button{padding:7px;overflow:hidden}.heroGrid img{height:150px;border-radius:11px;object-fit:contain;object-position:center;background:linear-gradient(145deg,#78b5db19,#e2f5ff0d)}
+.heroGrid button.chosen{border:2px solid var(--gold);box-shadow:0 0 15px #f4c66b25}.heroGrid b{display:block;font-size:14px;margin-top:4px}
+nav{padding:7px 6px calc(7px + env(safe-area-inset-bottom));background:linear-gradient(180deg,#14334bec,#0b2236fc);border-top:1px solid var(--stroke)}
+nav button{border-radius:12px;min-height:47px;color:#d5edf9}nav .chosen{background:#2d5572;color:#ffdc97;box-shadow:inset 0 0 0 1px #b5e3fc21}
+#modal{background:radial-gradient(ellipse at 50% 25%,#204967f5,#0b2337fb 68%)}
+@media(max-height:650px){.screen.home{gap:5px}.screen h1{font-size:25px}.screen h2{font-size:20px}.heroGrid img{height:120px}.screen{padding:9px}.hudrow>div{padding:4px 7px}.balance{padding:4px 8px}.district{margin-top:4px}}
+@media(max-width:360px){header{gap:5px;padding-inline:8px}#wallet{font-size:11px}.hudrow small{font-size:8px}.heroGrid img{height:130px}.row .install{font-size:10.5px}}
