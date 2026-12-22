@@ -34,3 +34,6 @@ nav button{border-radius:12px;min-height:47px;color:#d5edf9}nav .chosen{backgrou
 #modal{background:radial-gradient(ellipse at 50% 25%,#204967f5,#0b2337fb 68%)}
 @media(max-height:650px){.screen.home{gap:5px}.screen h1{font-size:25px}.screen h2{font-size:20px}.heroGrid img{height:120px}.screen{padding:9px}.hudrow>div{padding:4px 7px}.balance{padding:4px 8px}.district{margin-top:4px}}
 @media(max-width:360px){header{gap:5px;padding-inline:8px}#wallet{font-size:11px}.hudrow small{font-size:8px}.heroGrid img{height:130px}.row .install{font-size:10.5px}}
+
+/* Fixed safe-area header and HUD alignment, verified against the deployed viewport. */
+header{height:calc(60px + env(safe-area-inset-top));padding:calc(7px + env(safe-area-inset-top)) 11px 8px}header button{height:40px;min-height:40px;padding:0 10px;line-height:1;display:grid;place-items:center}#hud{top:calc(64px + env(safe-area-inset-top))}.screen{top:calc(64px + env(safe-area-inset-top))}
